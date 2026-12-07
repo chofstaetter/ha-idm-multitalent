@@ -1,0 +1,46 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect iDM Multitalent 002",
+        "description": "Raw TCP connection to your RS-422-to-Ethernet bridge (e.g. W&T Com-Server++, Elfin EW11, USR-TCP232, ser2net).",
+        "data": {
+          "host": "IP address / Hostname",
+          "port": "TCP port",
+          "scan_interval": "Sensor polling interval (seconds)",
+          "room_sensor": "Optional HA room temperature sensor for Heating Circuit A",
+          "allow_write": "Allow write commands to the heat pump"
+        }
+      },
+      "reconfigure": {
+        "title": "Reconfigure iDM Multitalent 002",
+        "description": "Change IP address / hostname or TCP port of your RS-422-to-Ethernet bridge. Existing entities and history are preserved.",
+        "data": {
+          "host": "IP address / Hostname",
+          "port": "TCP port"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Failed to connect to the RS-422 TCP bridge (check IP, port, 19200 8E1 and wiring).",
+      "unsupported_firmware": "Controller reported an unknown firmware version.",
+      "unknown": "Unexpected error."
+    },
+    "abort": {
+      "already_configured": "This heat pump is already configured.",
+      "reconfigure_successful": "Re-configuration was successful."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "iDM Multitalent 002 Options",
+        "data": {
+          "scan_interval": "Sensor polling interval (seconds)",
+          "room_sensor": "Optional HA room temperature sensor for Heating Circuit A",
+          "allow_write": "Allow write commands to the heat pump"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "iDM Multitalent 002 verbinden",
+        "description": "Raw-TCP-Verbindung zum RS-422-Ethernet-Konverter (z. B. W&T Com-Server++, Elfin EW11, USR-TCP232, ser2net).",
+        "data": {
+          "host": "IP-Adresse / Hostname",
+          "port": "TCP-Port",
+          "scan_interval": "Abfrage-Intervall Sensoren (Sekunden)",
+          "room_sensor": "HA-Raumtemperatur-Sensor für Heizkreis A (optional)",
+          "allow_write": "Schreibbefehle an die Wärmepumpe erlauben"
+        }
+      },
+      "reconfigure": {
+        "title": "iDM Multitalent 002 neu konfigurieren",
+        "description": "IP-Adresse / Hostname oder TCP-Port des RS-422-Ethernet-Konverters ändern. Bestehende Entitäten und Verlaufsdaten bleiben erhalten.",
+        "data": {
+          "host": "IP-Adresse / Hostname",
+          "port": "TCP-Port"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Verbindung zum RS-422-Konverter fehlgeschlagen (IP, Port, 19200 8E1 und Verkabelung prüfen).",
+      "unsupported_firmware": "Unbekannte Firmware-Version gemeldet.",
+      "unknown": "Unerwarteter Fehler."
+    },
+    "abort": {
+      "already_configured": "Diese Wärmepumpe ist bereits eingerichtet.",
+      "reconfigure_successful": "Neukonfiguration war erfolgreich."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "iDM Multitalent 002 Optionen",
+        "data": {
+          "scan_interval": "Abfrage-Intervall Sensoren (Sekunden)",
+          "room_sensor": "HA-Raumtemperatur-Sensor für Heizkreis A (optional)",
+          "allow_write": "Schreibbefehle an die Wärmepumpe erlauben"
+        }
+      }
+    }
+  }
+}
